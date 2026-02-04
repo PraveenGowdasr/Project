@@ -80,7 +80,7 @@ The Home Services Application is a platform designed to connect users with servi
 
 1. **Clone the Repository**
     ```bash
-    git clone https://github.com/Mahaning/Home_Service_Django_Project.git
+    git clone https://github.com/PraveenGowdasr/Project.git
     cd Home_Service_Django_Project
     ```
 
