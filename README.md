@@ -1,6 +1,3 @@
-# Home_Service_Django_Project
-
-
 # Home Services Application
 
 ## Overview
